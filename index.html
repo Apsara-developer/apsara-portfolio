@@ -1,62 +1,195 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Apsara G — Software Developer portfolio showcasing full-stack development, AI and computer vision projects.">
+
+  <!-- Primary SEO -->
+  <title>Apsara G | Software Developer Portfolio | Full Stack & AI/ML</title>
+
+  <meta name="description" content="Explore the portfolio of Apsara G, Software Developer and CSE student. Discover Full Stack Development, React, Node.js, Java, Python, AI/ML and computer vision projects, internships and technical skills.">
+
+  <meta name="author" content="Apsara G">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="googlebot" content="index, follow">
   <meta name="theme-color" content="#08090d">
-  <title>Apsara G — Software Developer</title>
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://apsara-portfolio.onrender.com/">
+
+  <!-- Open Graph: social media sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Apsara G | Software Developer Portfolio">
+  <meta property="og:description" content="Discover Apsara G's software development portfolio, Full Stack applications, AI/ML projects, technical skills and professional experience.">
+  <meta property="og:url" content="https://apsara-portfolio.onrender.com/">
+  <meta property="og:site_name" content="Apsara G Portfolio">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Twitter sharing -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Apsara G | Software Developer Portfolio">
+  <meta name="twitter:description" content="Full Stack Development, AI/ML projects, technical skills and software development experience by Apsara G.">
+
+  <!-- Person structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Apsara G",
+    "url": "https://apsara-portfolio.onrender.com/",
+    "jobTitle": "Aspiring Software Developer",
+    "description": "Computer Science and Engineering student specialising in AI and Machine Learning, interested in Full Stack Development, software engineering and computer vision.",
+    "sameAs": [
+      "https://github.com/Apsara-developer",
+      "https://www.linkedin.com/in/apsara-g-a46616300/",
+      "https://leetcode.com/u/apsara_22/"
+    ],
+    "knowsAbout": [
+      "Software Development",
+      "Full Stack Development",
+      "React.js",
+      "Node.js",
+      "Java",
+      "Python",
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Computer Vision",
+      "TensorFlow",
+      "OpenCV",
+      "MediaPipe"
+    ]
+  }
+  </script>
+
+  <!-- Fonts and CSS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <div class="cursor-glow" aria-hidden="true"></div>
   <div class="noise" aria-hidden="true"></div>
 
   <header class="header">
-    <a class="logo" href="#home" aria-label="Apsara home"><span class="logo-icon">A</span><span>APSARA<span class="logo-muted">.G</span></span></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <a class="logo" href="#home" aria-label="Apsara home">
+      <span class="logo-icon">A</span>
+      <span>APSARA<span class="logo-muted">.G</span></span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
     <nav class="nav" id="nav">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
       <a class="nav-cta" href="#contact">Contact <span>↗</span></a>
     </nav>
   </header>
 
   <main>
+    <!-- HERO -->
     <section class="hero wrap" id="home">
       <div class="hero-copy">
-        <div class="availability"><i></i> AVAILABLE FOR SOFTWARE DEVELOPMENT OPPORTUNITIES</div>
-        <p class="hero-pretitle">HELLO WORLD, I'M</p>
-        <h1 class="hero-name">Apsara<span class="lime">.</span> <span class="stroke">G</span></h1>
-        <div class="hero-caption">
-          <div class="role-block"><span class="tiny-label">ROLE</span><h2>Aspiring Software<br>Developer</h2><span class="role-sub">Full-stack · AI/ML · Computer Vision</span></div>
-          <p class="hero-summary">I build digital experiences that bring ideas to life — from responsive web applications to intelligent systems powered by machine learning.</p>
+        <div class="availability">
+          <i></i> AVAILABLE FOR SOFTWARE DEVELOPMENT OPPORTUNITIES
         </div>
-        <div class="hero-buttons"><a class="btn btn-lime" href="#projects">Explore projects <span>↘</span></a><a class="btn btn-ghost" href="#contact">Let's connect <span>↗</span></a></div>
-        <div class="hero-social"><a href="https://github.com/Apsara-developer" target="_blank" rel="noopener">GITHUB ↗</a><a href="https://www.linkedin.com/in/apsara-g-a46616300/" target="_blank" rel="noopener">LINKEDIN ↗</a><a href="https://leetcode.com/u/apsara_22/" target="_blank" rel="noopener">LEETCODE ↗</a></div>
+
+        <p class="hero-pretitle">HELLO WORLD, I'M</p>
+
+        <h1 class="hero-name">
+          Apsara<span class="lime">.</span> <span class="stroke">G</span>
+        </h1>
+
+        <div class="hero-caption">
+          <div class="role-block">
+            <span class="tiny-label">ROLE</span>
+            <h2>Aspiring Software<br>Developer</h2>
+            <span class="role-sub">Full-stack · AI/ML · Computer Vision</span>
+          </div>
+
+          <p class="hero-summary">
+            I build digital experiences that bring ideas to life — from responsive web applications to intelligent systems powered by machine learning.
+          </p>
+        </div>
+
+        <div class="hero-buttons">
+          <a class="btn btn-lime" href="#projects">Explore projects <span>↘</span></a>
+          <a class="btn btn-ghost" href="#contact">Let's connect <span>↗</span></a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://github.com/Apsara-developer" target="_blank" rel="noopener">GITHUB ↗</a>
+          <a href="https://www.linkedin.com/in/apsara-g-a46616300/" target="_blank" rel="noopener">LINKEDIN ↗</a>
+          <a href="https://leetcode.com/u/apsara_22/" target="_blank" rel="noopener">LEETCODE ↗</a>
+        </div>
       </div>
+
       <div class="hero-visual">
         <div class="visual-grid"></div>
-        <div class="halo halo-a"></div><div class="halo halo-b"></div>
-        <div class="monogram"><span>AG</span><small>CREATIVE<br>DEVELOPER</small></div>
-        <div class="float-card card-top"><span class="float-icon">✳</span><span>DESIGN<br>THINKING</span></div>
-        <div class="float-card card-bottom"><span class="float-icon">&lt;/&gt;</span><span>CODE WITH<br>PURPOSE</span></div>
+        <div class="halo halo-a"></div>
+        <div class="halo halo-b"></div>
+
+        <div class="monogram">
+          <span>AG</span>
+          <small>CREATIVE<br>DEVELOPER</small>
+        </div>
+
+        <div class="float-card card-top">
+          <span class="float-icon">✳</span>
+          <span>DESIGN<br>THINKING</span>
+        </div>
+
+        <div class="float-card card-bottom">
+          <span class="float-icon">&lt;/&gt;</span>
+          <span>CODE WITH<br>PURPOSE</span>
+        </div>
+
         <span class="visual-coordinate">09° 27' N<br>77° 33' E</span>
         <span class="visual-orbit-text">LEARN · BUILD · ITERATE ·</span>
       </div>
-      <div class="hero-foot"><span>PORTFOLIO / 2026</span><span>SCROLL TO DISCOVER <b>↓</b></span><span>RAJAPALAYAM, INDIA</span></div>
+
+      <div class="hero-foot">
+        <span>PORTFOLIO / 2026</span>
+        <span>SCROLL TO DISCOVER <b>↓</b></span>
+        <span>RAJAPALAYAM, INDIA</span>
+      </div>
     </section>
 
-    <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>BUILDING THE FUTURE</span><b>✳</b><span>ONE LINE AT A TIME</span><b>✳</b><span>BUILDING THE FUTURE</span><b>✳</b><span>ONE LINE AT A TIME</span><b>✳</b></div></div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>BUILDING THE FUTURE</span><b>✳</b>
+        <span>ONE LINE AT A TIME</span><b>✳</b>
+        <span>BUILDING THE FUTURE</span><b>✳</b>
+        <span>ONE LINE AT A TIME</span><b>✳</b>
+      </div>
+    </div>
 
+    <!-- ABOUT -->
     <section class="section wrap" id="about">
-      <div class="section-aside"><span class="eyebrow">01 / ABOUT ME</span><div class="aside-line"></div><span class="aside-note">A curious mind<br>with a builder's spirit.</span></div>
+      <div class="section-aside">
+        <span class="eyebrow">01 / ABOUT ME</span>
+        <div class="aside-line"></div>
+        <span class="aside-note">A curious mind<br>with a builder's spirit.</span>
+      </div>
+
       <div class="section-main">
         <h2 class="section-title">Turning curiosity<br>into <em>creation.</em></h2>
-        <p class="lead">I'm a Computer Science and Engineering undergraduate specialising in Artificial Intelligence and Machine Learning at Sri Ramakrishna Engineering College.</p>
-        <p class="muted-copy">I have a strong foundation in Java, Python, data structures and algorithms, object-oriented programming, databases, operating systems, and computer networks. I enjoy developing full-stack applications and exploring how machine learning and computer vision can solve practical problems. I value clean implementation, continuous learning, and collaborative work.</p>
+
+        <p class="lead">
+          I'm a Computer Science and Engineering undergraduate specialising in Artificial Intelligence and Machine Learning at Sri Ramakrishna Engineering College.
+        </p>
+
+        <p class="muted-copy">
+          I have a strong foundation in Java, Python, data structures and algorithms, object-oriented programming, databases, operating systems, and computer networks. I enjoy developing full-stack applications and exploring how machine learning and computer vision can solve practical problems. I value clean implementation, continuous learning, and collaborative work.
+        </p>
+
         <div class="stats">
           <div class="stat"><strong data-count="8.35">8.35</strong><span>CGPA</span></div>
           <div class="stat"><strong data-count="150">150+</strong><span>LeetCode solved</span></div>
@@ -66,87 +199,298 @@
       </div>
     </section>
 
+    <!-- SKILLS -->
     <section class="section wrap" id="skills">
-      <div class="section-aside"><span class="eyebrow">02 / TOOLKIT</span><div class="aside-line"></div><span class="aside-note">Tools I use to<br>make things happen.</span></div>
+      <div class="section-aside">
+        <span class="eyebrow">02 / TOOLKIT</span>
+        <div class="aside-line"></div>
+        <span class="aside-note">Tools I use to<br>make things happen.</span>
+      </div>
+
       <div class="section-main">
         <h2 class="section-title">My tech<br><em>stack.</em></h2>
+
         <div class="skill-grid">
-          <article class="skill"><span class="skill-no">01</span><div><h3>Programming</h3><p>Java · Python</p></div><span class="skill-symbol">⌘</span></article>
-          <article class="skill"><span class="skill-no">02</span><div><h3>Core concepts</h3><p>DSA · OOP · DBMS · Problem Solving</p></div><span class="skill-symbol">◈</span></article>
-          <article class="skill"><span class="skill-no">03</span><div><h3>Web development</h3><p>HTML · CSS · JavaScript · React · Node · REST APIs</p></div><span class="skill-symbol">⌁</span></article>
-          <article class="skill"><span class="skill-no">04</span><div><h3>Databases & tools</h3><p>MySQL · MongoDB · Git · GitHub · VS Code</p></div><span class="skill-symbol">▤</span></article>
-          <article class="skill skill-full"><span class="skill-no">05</span><div><h3>AI & computer vision</h3><p>Machine Learning · TensorFlow · OpenCV · MediaPipe</p></div><span class="skill-symbol">✳</span></article>
+          <article class="skill">
+            <span class="skill-no">01</span>
+            <div><h3>Programming</h3><p>Java · Python</p></div>
+            <span class="skill-symbol">⌘</span>
+          </article>
+
+          <article class="skill">
+            <span class="skill-no">02</span>
+            <div><h3>Core concepts</h3><p>DSA · OOP · DBMS · Problem Solving</p></div>
+            <span class="skill-symbol">◈</span>
+          </article>
+
+          <article class="skill">
+            <span class="skill-no">03</span>
+            <div><h3>Web development</h3><p>HTML · CSS · JavaScript · React · Node · REST APIs</p></div>
+            <span class="skill-symbol">⌁</span>
+          </article>
+
+          <article class="skill">
+            <span class="skill-no">04</span>
+            <div><h3>Databases & tools</h3><p>MySQL · MongoDB · Git · GitHub · VS Code</p></div>
+            <span class="skill-symbol">▤</span>
+          </article>
+
+          <article class="skill skill-full">
+            <span class="skill-no">05</span>
+            <div><h3>AI & computer vision</h3><p>Machine Learning · TensorFlow · OpenCV · MediaPipe</p></div>
+            <span class="skill-symbol">✳</span>
+          </article>
         </div>
       </div>
     </section>
 
+    <!-- EXPERIENCE -->
     <section class="section wrap" id="experience">
-      <div class="section-aside"><span class="eyebrow">03 / EXPERIENCE</span><div class="aside-line"></div><span class="aside-note">Learning by doing.<br>Growing with every build.</span></div>
+      <div class="section-aside">
+        <span class="eyebrow">03 / EXPERIENCE</span>
+        <div class="aside-line"></div>
+        <span class="aside-note">Learning by doing.<br>Growing with every build.</span>
+      </div>
+
       <div class="section-main">
         <h2 class="section-title">Work that<br><em>shaped me.</em></h2>
+
         <div class="timeline">
-          <article class="job"><div class="job-date">DEC 2025 <span>· PULIYANGUDI</span></div><div class="job-content"><h3>Web Developer Intern</h3><h4>Aram Analytics</h4><ul><li>Built two responsive web pages using HTML, CSS, JavaScript, and React.js.</li><li>Collaborated with a two-member team to implement and test application features.</li><li>Added features, resolved bugs, and used Git/GitHub for version control.</li></ul><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Git</span></div></div></article>
-          <article class="job"><div class="job-date">JUN 2025 <span>· RAJAPALAYAM</span></div><div class="job-content"><h3>MERN Stack Developer Intern</h3><h4>ANJANA INFOTECH</h4><ul><li>Engineered a full-stack task management application using MongoDB, React.js, and Node.js.</li><li>Integrated frontend features with backend APIs and managed MongoDB data.</li><li>Validated features, addressed issues, and contributed to enhancements.</li></ul><div class="tags"><span>MongoDB</span><span>React</span><span>Node.js</span><span>REST APIs</span></div></div></article>
+          <article class="job">
+            <div class="job-date">DEC 2025 <span>· PULIYANGUDI</span></div>
+            <div class="job-content">
+              <h3>Web Developer Intern</h3>
+              <h4>Aram Analytics</h4>
+              <ul>
+                <li>Built two responsive web pages using HTML, CSS, JavaScript, and React.js.</li>
+                <li>Collaborated with a two-member team to implement and test application features.</li>
+                <li>Added features, resolved bugs, and used Git/GitHub for version control.</li>
+              </ul>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Git</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="job">
+            <div class="job-date">JUN 2025 <span>· RAJAPALAYAM</span></div>
+            <div class="job-content">
+              <h3>MERN Stack Developer Intern</h3>
+              <h4>ANJANA INFOTECH</h4>
+              <ul>
+                <li>Engineered a full-stack task management application using MongoDB, React.js, and Node.js.</li>
+                <li>Integrated frontend features with backend APIs and managed MongoDB data.</li>
+                <li>Validated features, addressed issues, and contributed to enhancements.</li>
+              </ul>
+              <div class="tags">
+                <span>MongoDB</span><span>React</span><span>Node.js</span><span>REST APIs</span>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
+    <!-- FEATURED PROJECTS -->
     <section class="section wrap" id="projects">
-      <div class="section-aside"><span class="eyebrow">04 / SELECTED WORK</span><div class="aside-line"></div><span class="aside-note">Ideas made real<br>through code.</span></div>
+      <div class="section-aside">
+        <span class="eyebrow">04 / SELECTED WORK</span>
+        <div class="aside-line"></div>
+        <span class="aside-note">Ideas made real<br>through code.</span>
+      </div>
+
       <div class="section-main">
         <h2 class="section-title">Featured<br><em>projects.</em></h2>
+
         <div class="project-grid">
-          <article class="project project-large"><div class="project-art brain-art"><span class="art-orbit"></span><span class="art-center">AI<span>✳</span></span><small>DEEP LEARNING / 01</small></div><div class="project-info"><div class="project-meta"><span>AI · DEEP LEARNING</span><span>AUG 2026</span></div><h3>AI-Powered Brain<br>Tumor Detection</h3><p>Developed an MRI classification pipeline for glioma, meningioma, pituitary tumor, and no-tumor categories, with Grad-CAM++ visual explanations.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>ResNet50</span><span>Grad-CAM++</span></div><span class="project-role">BACKEND DEVELOPER</span></div></article>
-          <article class="project"><div class="project-art eye-art"><span class="eye-ring"></span><span class="eye-pupil"></span><small>COMPUTER VISION / 02</small></div><div class="project-info"><div class="project-meta"><span>COMPUTER VISION</span><span>APR 2026</span></div><h3>Eye Strain & Sleep<br>Quality Estimator</h3><p>Real-time fatigue monitoring using facial landmarks and blink detection to estimate eye strain and provide feedback.</p><div class="tags"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>ML</span></div><span class="project-role">SOFTWARE DEVELOPER</span></div></article>
-          <article class="project"><div class="project-art yoga-art"><span class="yoga-figure">✳</span><small>POSE ESTIMATION / 03</small></div><div class="project-info"><div class="project-meta"><span>COMPUTER VISION</span><span>MAY 2025</span></div><h3>Yoga Posture<br>Correction System</h3><p>Built a pose assessment system that extracts body keypoints, recognises yoga poses, and identifies posture deviations.</p><div class="tags"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>ML</span></div><span class="project-role">SOFTWARE DEVELOPER</span></div></article>
+          <article class="project project-large">
+            <div class="project-art brain-art">
+              <span class="art-orbit"></span>
+              <span class="art-center">AI<span>✳</span></span>
+              <small>DEEP LEARNING / 01</small>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta"><span>AI · DEEP LEARNING</span><span>AUG 2026</span></div>
+              <h3>AI-Powered Brain<br>Tumor Detection</h3>
+              <p>Developed an MRI classification pipeline for glioma, meningioma, pituitary tumor, and no-tumor categories, with Grad-CAM++ visual explanations.</p>
+              <div class="tags">
+                <span>Python</span><span>FastAPI</span><span>ResNet50</span><span>Grad-CAM++</span>
+              </div>
+              <span class="project-role">BACKEND DEVELOPER</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-art eye-art">
+              <span class="eye-ring"></span>
+              <span class="eye-pupil"></span>
+              <small>COMPUTER VISION / 02</small>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta"><span>COMPUTER VISION</span><span>APR 2026</span></div>
+              <h3>Eye Strain & Sleep<br>Quality Estimator</h3>
+              <p>Real-time fatigue monitoring using facial landmarks and blink detection to estimate eye strain and provide feedback.</p>
+              <div class="tags">
+                <span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>ML</span>
+              </div>
+              <span class="project-role">SOFTWARE DEVELOPER</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-art yoga-art">
+              <span class="yoga-figure">✳</span>
+              <small>POSE ESTIMATION / 03</small>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta"><span>COMPUTER VISION</span><span>MAY 2025</span></div>
+              <h3>Yoga Posture<br>Correction System</h3>
+              <p>Built a pose assessment system that extracts body keypoints, recognises yoga poses, and identifies posture deviations.</p>
+              <div class="tags">
+                <span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>ML</span>
+              </div>
+              <span class="project-role">SOFTWARE DEVELOPER</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
+    <!-- INTERNSHIP PROJECTS -->
     <section class="section wrap" id="intern-projects">
-      <div class="section-aside"><span class="eyebrow">05 / INTERNSHIP PROJECTS</span><div class="aside-line"></div><span class="aside-note">Practical solutions<br>from real requirements.</span></div>
+      <div class="section-aside">
+        <span class="eyebrow">05 / INTERNSHIP PROJECTS</span>
+        <div class="aside-line"></div>
+        <span class="aside-note">Practical solutions<br>from real requirements.</span>
+      </div>
+
       <div class="section-main">
         <h2 class="section-title">More things<br><em>I've built.</em></h2>
+
         <div class="extra-projects">
-          <article><span class="extra-index">A / ARAM ANALYTICS · DEC 2025</span><h3>Online Quiz Generation Using PDF <span>↗</span></h3><p>Built a web application that extracts PDF content to create quizzes, with document upload, quiz participation, score visualisation, and MongoDB result tracking.</p><div class="tags"><span>React.js</span><span>JavaScript</span><span>Node.js</span><span>MongoDB</span></div></article>
-          <article><span class="extra-index">B / ANJANA INFOTECH · JUN 2025</span><h3>Personal Task Management App <span>↗</span></h3><p>Created a MERN application with authentication, authorisation, and CRUD operations for task creation, updates, retrieval, and deletion through REST APIs.</p><div class="tags"><span>MongoDB</span><span>Express.js</span><span>React</span><span>Node.js</span></div></article>
+          <article>
+            <span class="extra-index">A / ARAM ANALYTICS · DEC 2025</span>
+            <h3>Online Quiz Generation Using PDF <span>↗</span></h3>
+            <p>Built a web application that extracts PDF content to create quizzes, with document upload, quiz participation, score visualisation, and MongoDB result tracking.</p>
+            <div class="tags">
+              <span>React.js</span><span>JavaScript</span><span>Node.js</span><span>MongoDB</span>
+            </div>
+          </article>
+
+          <article>
+            <span class="extra-index">B / ANJANA INFOTECH · JUN 2025</span>
+            <h3>Personal Task Management App <span>↗</span></h3>
+            <p>Created a MERN application with authentication, authorisation, and CRUD operations for task creation, updates, retrieval, and deletion through REST APIs.</p>
+            <div class="tags">
+              <span>MongoDB</span><span>Express.js</span><span>React</span><span>Node.js</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
+    <!-- EDUCATION -->
     <section class="section wrap" id="education">
-      <div class="section-aside"><span class="eyebrow">06 / BACKGROUND</span><div class="aside-line"></div><span class="aside-note">A foundation for<br>what comes next.</span></div>
+      <div class="section-aside">
+        <span class="eyebrow">06 / BACKGROUND</span>
+        <div class="aside-line"></div>
+        <span class="aside-note">A foundation for<br>what comes next.</span>
+      </div>
+
       <div class="section-main">
         <h2 class="section-title">Education &<br><em>milestones.</em></h2>
+
         <div class="education-list">
-          <article><span>2023 — 2027</span><div><h3>B.E. Computer Science and Engineering</h3><p>Sri Ramakrishna Engineering College, Coimbatore</p><b>CGPA 8.35 · GPA 8.73</b></div></article>
-          <article><span>2021 — 2023</span><div><h3>Higher Secondary Education</h3><p>P.A.C.R. Ammani Ammal's Girls Higher Secondary School</p><b>89.6%</b></div></article>
-          <article><span>2021</span><div><h3>SSLC</h3><p>Nadar Matriculation Higher Secondary School</p></div></article>
+          <article>
+            <span>2023 — 2027</span>
+            <div>
+              <h3>B.E. Computer Science and Engineering</h3>
+              <p>Sri Ramakrishna Engineering College, Coimbatore</p>
+              <b>CGPA 8.35 · GPA 8.73</b>
+            </div>
+          </article>
+
+          <article>
+            <span>2021 — 2023</span>
+            <div>
+              <h3>Higher Secondary Education</h3>
+              <p>P.A.C.R. Ammani Ammal's Girls Higher Secondary School</p>
+              <b>89.6%</b>
+            </div>
+          </article>
+
+          <article>
+            <span>2021</span>
+            <div>
+              <h3>SSLC</h3>
+              <p>Nadar Matriculation Higher Secondary School</p>
+            </div>
+          </article>
         </div>
+
         <div class="credentials">
-          <div><h3>Certifications</h3><p>HackerRank SQL (Basic) · Privacy and Security in Online Social Media · Cyber Security and Privacy · Introduction to LLMs · CodeChef Java Certification Test (82%)</p></div>
-          <div><h3>Coding achievements</h3><p>150+ LeetCode problems · Gold and Silver Java badges on HackerRank · Silver Problem Solving badge on CodeChef · Novice Level 1 and Star badges on HackerEarth</p></div>
-          <div><h3>Languages</h3><p>Tamil · English · Hindi</p></div>
+          <div>
+            <h3>Certifications</h3>
+            <p>HackerRank SQL (Basic) · Privacy and Security in Online Social Media · Cyber Security and Privacy · Introduction to LLMs · CodeChef Java Certification Test (82%)</p>
+          </div>
+
+          <div>
+            <h3>Coding achievements</h3>
+            <p>150+ LeetCode problems · Gold and Silver Java badges on HackerRank · Silver Problem Solving badge on CodeChef · Novice Level 1 and Star badges on HackerEarth</p>
+          </div>
+
+          <div>
+            <h3>Languages</h3>
+            <p>Tamil · English · Hindi</p>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- CONTACT -->
     <section class="contact" id="contact">
       <div class="wrap contact-wrap">
         <span class="eyebrow">07 / GET IN TOUCH</span>
         <p class="contact-kicker">HAVE AN OPPORTUNITY OR IDEA?</p>
         <h2>Let's build<br><em>what's next.</em></h2>
-        <a class="contact-email" href="mailto:apsaragmr72@gmail.com">apsaragmr72@gmail.com <span>↗</span></a>
+
+        <a class="contact-email" href="mailto:apsaragmr72@gmail.com">
+          apsaragmr72@gmail.com <span>↗</span>
+        </a>
+
         <div class="contact-bottom">
-          <div><span class="contact-label">LOCATION</span><p>Rajapalayam, Tamil Nadu, India</p></div>
-          <div><span class="contact-label">PHONE</span><p><a href="tel:+919345984070">+91 93459 84070</a></p></div>
-          <div><span class="contact-label">ELSEWHERE</span><p><a href="https://github.com/Apsara-developer" target="_blank" rel="noopener">GitHub ↗</a>　<a href="https://www.linkedin.com/in/apsara-g-a46616300/" target="_blank" rel="noopener">LinkedIn ↗</a>　<a href="https://leetcode.com/u/apsara_22/" target="_blank" rel="noopener">LeetCode ↗</a></p></div>
+          <div>
+            <span class="contact-label">LOCATION</span>
+            <p>Rajapalayam, Tamil Nadu, India</p>
+          </div>
+
+          <div>
+            <span class="contact-label">PHONE</span>
+            <p><a href="tel:+919345984070">+91 93459 84070</a></p>
+          </div>
+
+          <div>
+            <span class="contact-label">ELSEWHERE</span>
+            <p>
+              <a href="https://github.com/Apsara-developer" target="_blank" rel="noopener">GitHub ↗</a>
+              　<a href="https://www.linkedin.com/in/apsara-g-a46616300/" target="_blank" rel="noopener">LinkedIn ↗</a>
+              　<a href="https://leetcode.com/u/apsara_22/" target="_blank" rel="noopener">LeetCode ↗</a>
+            </p>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer"><span>© <span id="year"></span> APSARA G</span><span>DESIGNED WITH INTENTION · BUILT WITH CODE</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <footer class="footer">
+    <span>© <span id="year"></span> APSARA G</span>
+    <span>DESIGNED WITH INTENTION · BUILT WITH CODE</span>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
